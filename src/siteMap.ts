@@ -13,6 +13,7 @@ export const routes = {
   academic: "/academic-projects",
   groupProduction: "/academic-projects/group-production",
   personalReflection: "/academic-projects/personal-reflection",
+  photographySeries: "/academic-projects/photography-series",
 } as const;
 
 /** Anchor targets used by the main navigation. */
@@ -22,7 +23,7 @@ export const anchors = {
   film: "film",
 } as const;
 
-/** Main navigation, in reading order. "Work" and "Contact" scroll to sections. */
+/** Main navigation, in reading order. */
 export const mainNav = [
   { label: "About me", to: routes.about },
   { label: "Work", to: `${routes.home}#${anchors.work}` },
@@ -30,11 +31,12 @@ export const mainNav = [
   { label: "Contact", to: `#${anchors.contact}` },
 ] as const;
 
-/** Sub-navigation shown only inside the Academic and Creative Projects section. */
+/** Sub-navigation for Academic and Creative Projects. */
 export const academicNav = [
   { label: "Overview", to: routes.academic },
   { label: "Group production", to: routes.groupProduction },
   { label: "Personal reflection", to: routes.personalReflection },
+  { label: "Photography Series", to: routes.photographySeries },
 ] as const;
 
 const pageTitles: Record<string, string> = {
@@ -48,19 +50,17 @@ const pageTitles: Record<string, string> = {
   [routes.groupProduction]: "Cheetah Perfume: group production",
   [routes.personalReflection]:
     "Creating our perfume advertisement: personal reflection",
+  [routes.photographySeries]: "Photography Series",
 };
 
-/** Returns the browser-tab title for a path, falling back for unknown pages. */
+/** Returns the browser-tab title for a path. */
 export function pageTitle(pathname: string): string {
   const normalised =
     pathname.length > 1 ? pathname.replace(/\/$/, "") : pathname;
   return pageTitles[normalised] ?? "Page not found";
 }
 
-/**
- * Addresses from the Phase 1 site. They were public, so each one now forwards
- * to its nearest replacement instead of breaking.
- */
+/** Addresses from the Phase 1 site. */
 export const legacyRedirects = [
   { from: "/projects", to: `/#${anchors.work}` },
   { from: "/projects/*", to: `/#${anchors.work}` },
