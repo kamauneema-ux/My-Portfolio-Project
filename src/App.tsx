@@ -15,6 +15,7 @@ const AcademicLayout = lazy(() => import("./features/academic/AcademicLayout"));
 const AcademicOverview = lazy(() => import("./features/academic/AcademicOverview"));
 const GroupProduction = lazy(() => import("./features/academic/GroupProduction"));
 const PersonalReflection = lazy(() => import("./features/academic/PersonalReflection"));
+const PhotographySeries = lazy(() => import("./features/academic/PhotographySeries"));
 
 /** Maps every address to a page. Paths come from siteMap.ts. */
 export default function App() {
@@ -46,6 +47,7 @@ export default function App() {
           <Route index element={<AcademicOverview />} />
           <Route path={routes.groupProduction} element={<GroupProduction />} />
           <Route path={routes.personalReflection} element={<PersonalReflection />} />
+          <Route path={routes.photographySeries} element={<PhotographySeries />} />
         </Route>
       </Routes>
     </>
