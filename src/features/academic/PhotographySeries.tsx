@@ -139,9 +139,9 @@ export default function PhotographySeries() {
               reflection on the River Shannon created a
               contrast with the structured urban environment
               below. I was drawn to the balance between
-              movement and stillness of the roads and cars
+              movement and stillness: the roads and cars
               suggest everyday activity, while the river
-              and sky feel much calmer.
+              and sky feel calmer.
             </p>
 
             <p>
@@ -197,7 +197,7 @@ export default function PhotographySeries() {
             <p>
               Travel is one of my biggest passions, and my
               long term goal is to visit every country in
-              the world. I am currently on country 31,
+              the world. I have visited 32 countries,
               and each journey still feels like a privilege.
               Travelling with a passport that often requires
               visas and extra planning has made me value

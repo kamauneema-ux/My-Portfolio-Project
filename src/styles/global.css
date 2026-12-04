@@ -676,6 +676,11 @@ main:has(.home-epilogue-band) + .site-footer {
   font-size: 0.82rem;
 }
 
+html:has(.zoom-viewer[open]),
+html:has(.zoom-viewer[open]) body {
+  overflow: hidden;
+}
+
 /* A framed window slightly smaller than the screen; the whole image fits without scrolling. */
 .zoom-viewer {
   width: min(94vw, 1500px);
